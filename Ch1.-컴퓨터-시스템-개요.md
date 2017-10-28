@@ -64,5 +64,6 @@
 
 * 액세스(access) : CPU가 데이터를 기억 장치의 특정 장소에 저장하거나 이미 저장되어 있는 내용을 읽는 동작을 의미
 
+![CPU와  IO장치들 간의 접속](https://mblogthumb-phinf.pstatic.net/20121005_101/james_parku_1349425593656aUqYP_JPEG/43.jpg?type=w2)
 
 # 컴퓨터 구조의 발전 과정
